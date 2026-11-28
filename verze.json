@@ -1,7 +1,7 @@
 {
-  "versionCode": 4,
-  "versionName": "1.0.3",
+  "versionCode": 5,
+  "versionName": "1.0.4",
   "apk": "https://github.com/srppatrik/prsi-u-nas/releases/latest/download/PrsiUNas.apk",
   "stranka": "https://srppa.itch.io/prsi-u-nas",
-  "novinky": "• Rychlejší a spolehlivější počasí a místo\n• Aplikace sama nabídne novou verzi\n• Snadné obnovení automatické zálohy\n• Přehlednější okno rozhodující hry"
+  "novinky": "• Ruční oprava data hry\n• Zálohy jen na tlačítko\n• Náhled zálohy před obnovou\n• Přesnější místo hry"
 }
